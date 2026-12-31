@@ -1,10 +1,60 @@
 {
   "publisher": "Tebiz Group",
   "source": "База данных Tebiz Group",
+  "license": "CC-BY-4.0",
   "repo": "tebiz-rynok-antifrizov",
+  "slug": "tebiz-rynok-antifrizov",
   "hub": "Нефтяных масел",
   "title": "Анализ рынка антифризов в России",
   "url": "https://tebiz.ru/mi/rynok-antifrizov-v-rossii",
-  "version": "2026.1",
-  "generated_at": "2026-12-28T15:54:54+00:00"
+  "description": "",
+  "version": "2026.2",
+  "generated_at": "2026-12-31T03:00:17+00:00",
+  "market": {
+    "growth_tag": "Растущий",
+    "import_trend": true,
+    "forecast_tag": "Стабильный прогноз",
+    "sector": "",
+    "period": "",
+    "pages": "",
+    "updated": "",
+    "price_rub": 109800,
+    "hs6": [],
+    "okpd2": [],
+    "trends": [],
+    "patterns": [],
+    "sections": [],
+    "signals": [
+      {
+        "fact": "Смена режима: переход от стабилизации к сжатию импортного контура в натуральном и стоимостном выражениях.",
+        "level": "B",
+        "code": "IMPORT_CONTRACTION",
+        "year": 2024
+      },
+      {
+        "fact": "Ускорение внутри режима роста экспортных отгрузок при сохранении низкой ценовой базы.",
+        "level": "B",
+        "code": "TRADE_ROLE_SHIFT",
+        "year": 2024
+      },
+      {
+        "fact": "Расхождение режимов рублевой и валютной динамики цен (ценовая дивергенция). Темпы роста внутренних цен на импортную продукцию значительно опережают динамику цен в валюте контракта.",
+        "level": "B",
+        "code": "PRICE_RUB_USD_DIVERGENCE",
+        "year": 2024
+      },
+      {
+        "fact": "Смена режима географического распределения: резкое ускорение концентрации на китайском направлении при одновременном сжатии европейских каналов.",
+        "level": "B",
+        "code": "GEOGRAPHY_REALLOCATION",
+        "year": 2024
+      },
+      {
+        "fact": "Закрепление моно-режима в экспортном контуре: абсолютное доминирование продукции низкого ценового сегмента.",
+        "level": "B",
+        "code": "SEGMENT_LOW_END_DOMINANCE",
+        "year": 2024
+      }
+    ]
+  }
 }
